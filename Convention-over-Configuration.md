@@ -17,6 +17,10 @@ Follow up this simple tutorial which will guide you through.
 3. Implement hooks and testing methods
 5. Run test package
 
+## Prereq
+
+[Install](Installation) Pete in target schema. 
+
 ## 1. Create test package with description
 
 * package name has to have prefix `UT_`

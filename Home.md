@@ -4,7 +4,7 @@ Pete is simple, yet powerful PL/SQL testing suite. Pete allows you to choose the
 
 With Pete you can choose from 2 different approaches
 
-### Convention over Configuration
+### [Convention over Configuration](Convention-over-Configuration)
 
 when you want
 
@@ -12,7 +12,7 @@ when you want
 * almost human language for describing tests
 * selfcontained tests
     
-### Configuration over Convention
+### [Configuration over Convention](Configuration-over-Convention)
 
 when you want
 
