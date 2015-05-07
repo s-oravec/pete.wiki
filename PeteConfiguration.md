@@ -9,7 +9,7 @@ Use Pete's Configuration over Convention mode when you want
 
 ## Prereq
 
-[Installation](https://github.com/principal-engineering/pete/wiki/Installation) Pete in Oracle's sample SCOTT schema
+[Installation](Installation) Pete in Oracle's sample SCOTT schema
 
 ## 1. Create tested function
 
