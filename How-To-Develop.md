@@ -6,7 +6,7 @@ Set `sqlTool` used to connect and execute SQL\*Plus scripts in `./config/env/all
 
 Sample:
 
-````
+````javascript
 'use strict';
 
 module.exports = {
@@ -23,7 +23,7 @@ Create `./config/env/development.js` and define connection string for
 
 Sample:
 
-````
+````javascript
 'use strict';
 
 module.exports = {
