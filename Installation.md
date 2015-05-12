@@ -1,6 +1,6 @@
 # Installation
 
-**1. Grant required privileges to target schema**
+## 1. Grant required privileges to target schema**
 
 ````
 grant connect to <pete_schema>;  
@@ -11,7 +11,7 @@ grant create sequence to <pete_schema>;
 grant create view to <pete_schema>;
 ````
 
-**2. Connect to target schema and install Pete objects**
+## 2. Connect to target schema and install Pete objects**
 
 ````
 SQL> @install
