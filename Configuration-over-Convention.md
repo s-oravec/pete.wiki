@@ -15,7 +15,7 @@ Use Pete's Configuration over Convention mode when you want
 
 Create some function to test and make at least my favourite error and forget to return result from function
   
-````
+````PLSQL
 CREATE OR REPLACE FUNCTION get_salary(a_deptno_in IN emp.sal%TYPE)
     RETURN NUMBER AS
     l_result NUMBER;
@@ -30,7 +30,7 @@ END;
 All testing procedured have to be able to be called using parameters `a_xml_in` - input XML and `a_xml_out` - output XML. All other parameters have to be optional.
 Testing procedure is just wrapper, that provides required interface to Pete.
 
-````
+````PLSQL
 CREATE OR REPLACE PROCEDURE test_get_salary
 (
     a_xml_in  IN xmltype,
