@@ -43,7 +43,6 @@ BEGIN
                                                      .getStringVal));
     a_xml_out := xmltype.createxml('<TOTAL_SAL>' || l_result || '</TOTAL_SAL>');
 END;
-
 /
 ````
 
@@ -58,7 +57,7 @@ Create PL/SQL block definition in Pete repository.
 * description - describe test implemented by PLSQL block
 * method - in our case we have stored procedure, so only method argument will be specified
 
-````
+````PLSQL
 INSERT INTO pete_plsql_block
     (id, name, description, method)
 VALUES
@@ -84,7 +83,7 @@ Create test case definition in Pete repository.
 * name - test case name - give it a good name
 * description - describe test case
 
-````
+````PLSQL
 INSERT INTO pete_test_case
     (id, NAME, description)
 VALUES
@@ -105,7 +104,7 @@ Create input argument
 * name - name it well, it would help with reusing 
 * value - value as XML
 
-````
+````PLSQL
 INSERT INTO pete_input_param
     (id, name, value)
 VALUES
@@ -128,7 +127,7 @@ Now glue everything together - map PL/SQL to test case Test case mapping using i
 * description - describe instance of PL/SQL block
 * block_order - sort blocks in test case
     
-````
+````PLSQL
 INSERT INTO pete_plsql_block_in_case
     (id,
      test_case_id,
@@ -153,7 +152,7 @@ VALUES
 
 and commit;
 
-````
+````PLSQL
 commit;
 ````
 
@@ -161,7 +160,7 @@ commit;
 
 Now execute Test Case
 
-````
+````PLSQL
 begin
   pete.run(a_case_name_in => 'get_salary');
 end;
@@ -187,7 +186,7 @@ ORA-06512: at "SCOTT.PETE_CONFIGURATION_RUNNER", line 86
 
 Add missing return from function.
 
-````
+````PLSQL
 CREATE OR REPLACE FUNCTION get_salary(a_deptno_in IN emp.sal%TYPE)
     RETURN NUMBER AS
     l_result NUMBER;

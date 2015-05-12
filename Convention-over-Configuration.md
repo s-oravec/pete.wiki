@@ -27,7 +27,7 @@ Follow up this simple tutorial which will guide you through.
 * package description has to be defined in `description` variable of package
 * variable have to be either `pete_core.typ_description` or some `varchar2` with less than `4000 bytes`
 
-````
+````PLSQL
 CREATE OR REPLACE PACKAGE ut_test AS
 
     description VARCHAR2(255) := 'Test my amazing constraint';
@@ -45,7 +45,7 @@ END;
 
 All hook methods are optional. You choose whether to use them or not.
 
-````
+````PLSQL
 CREATE OR REPLACE PACKAGE ut_test AS
 
     description VARCHAR2(255) := 'Test my amazing constraint';
@@ -69,7 +69,7 @@ END;
 * it is best practice to describe what method does (or Pete makes up something generic like *"Executing method ut_test.method_1"*)
     * it is even better to describe it using `default` value of some input argument (as you can use it in implementation, as you will see later)
 
-````
+````PLSQL
 CREATE OR REPLACE PACKAGE ut_test AS
 
     description VARCHAR2(255) := 'Test my amazing constraint';
@@ -85,7 +85,6 @@ CREATE OR REPLACE PACKAGE ut_test AS
     PROCEDURE after_all;
 
 END;
-
 /
 ````
 
@@ -93,7 +92,7 @@ END;
 
 * in package body implement `before_all` hook method
 
-````
+````PLSQL
 CREATE OR REPLACE PACKAGE BODY ut_test AS
 
     PROCEDURE before_all IS
@@ -108,7 +107,7 @@ CREATE OR REPLACE PACKAGE BODY ut_test AS
     * call `pete_logger.log_method_description(d)` to set method description
     * implement test, that inserts into child table without existence of a referenced parent - it should fail
     
-````
+````PLSQL
     PROCEDURE ins_child_without_parent_fails(d VARCHAR2) IS
         l_thrown BOOLEAN := FALSE;
     BEGIN
@@ -135,7 +134,7 @@ CREATE OR REPLACE PACKAGE BODY ut_test AS
     * again, set method description
     * insert parent and then child record
 
-````
+````PLSQL
     PROCEDURE ins_child_with_parent_succeeds(d VARCHAR2) IS
     BEGIN
         --log
@@ -148,7 +147,7 @@ CREATE OR REPLACE PACKAGE BODY ut_test AS
 
 * implement `after_all` hook method to cleanup after tests
 
-````
+````PLSQL
     PROCEDURE after_all IS
     BEGIN
         EXECUTE IMMEDIATE 'drop table x_child';
@@ -156,7 +155,6 @@ CREATE OR REPLACE PACKAGE BODY ut_test AS
     END;
 
 END;
-
 /
 ````
 
