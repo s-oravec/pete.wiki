@@ -161,9 +161,9 @@ END;
 ## 5. Run test package
 Running tests in Pete is supereasy.
 
-* SQL*Plus
+* `SQL\*Plus` or `sqlcl`
 
-````
+````PLSQL
 SQL> set serveroutput on size unlimited
 SQL> set linesize 255
 SQL> set pages 0
