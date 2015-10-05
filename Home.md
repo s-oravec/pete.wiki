@@ -1,3 +1,5 @@
+<img src="https://github.com/principal-engineering/pete/blob/master/asssets/logo/Pete.png" height="50px">
+
 # Pete
 
 Pete is simple, yet powerful PL/SQL testing suite. Pete allows you to choose the right approach for your PL/SQL  code testing needs
